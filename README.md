@@ -148,16 +148,16 @@ PWA for death anniversaries, birthdays and holidays on the **Vietnamese lunar ca
 ### 📊 Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ducanhlv142&show_icons=true&hide_border=true&bg_color=0f172a&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ducanhlv142&layout=compact&hide_border=true&bg_color=0f172a&title_color=a855f7&text_color=e2e8f0&langs_count=6" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ducanhlv142&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ducanhlv142&hide_border=true&background=0f172a&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideLabels=e2e8f0&dates=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ducanhlv142&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ducanhlv142&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ducanhlv142&bg_color=0f172a&color=e2e8f0&line=a855f7&point=ffffff&area=true&area_color=6d28d9&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=ducanhlv142&hide_border=true&background=1a1b27&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideLabels=e2e8f0&dates=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0" />
 </p>
 
 ---
